@@ -1,0 +1,28 @@
+{
+  "name": "dashboard",
+  "sourceRoot": "apps/dashboard/src",
+  "projectType": "application",
+  "targets": {
+    "build": {
+      "executor": "@nx/angular:build",
+      "options": {
+        "outputPath": "dist/apps/dashboard",
+        "main": "apps/dashboard/src/main.ts",
+        "index": "apps/dashboard/src/index.html",
+        "tsConfig": "apps/dashboard/tsconfig.app.json",
+        "assets": ["apps/dashboard/src/favicon.ico", "apps/dashboard/src/assets"],
+        "styles": ["apps/dashboard/src/styles.css"],
+        "inlineStyleLanguage": "css"
+      }
+    },
+    "serve": {
+      "executor": "@nx/angular:serve",
+      "options": { "buildTarget": "dashboard:build", "port": 4200 }
+    },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "options": { "jestConfig": "apps/dashboard/jest.config.cjs" }
+    },
+    "lint": { "executor": "nx:noop" }
+  }
+}

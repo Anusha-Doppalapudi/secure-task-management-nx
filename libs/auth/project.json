@@ -1,0 +1,22 @@
+{
+  "name": "auth",
+  "sourceRoot": "libs/auth/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "options": {
+        "tsConfig": "libs/auth/tsconfig.lib.json"
+      }
+    },
+    "lint": { "executor": "nx:noop" },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/libs/auth"],
+      "options": {
+        "jestConfig": "libs/auth/jest.config.cjs",
+        "passWithNoTests": false
+      }
+    }
+  }
+}

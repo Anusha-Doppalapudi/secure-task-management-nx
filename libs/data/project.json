@@ -1,0 +1,15 @@
+{
+  "name": "data",
+  "sourceRoot": "libs/data/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "options": {
+        "tsConfig": "libs/data/tsconfig.lib.json"
+      }
+    },
+    "lint": { "executor": "nx:noop" },
+    "test": { "executor": "nx:noop" }
+  }
+}

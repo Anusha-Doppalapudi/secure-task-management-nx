@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light dark; }
+.container { max-width: 980px; margin: 0 auto; padding: 1rem; }
+.card { @apply rounded-2xl shadow p-4 bg-white dark:bg-slate-800 dark:text-slate-100; }
+.btn { @apply px-4 py-2 rounded-xl shadow; }
+.input { @apply border rounded-xl px-3 py-2 w-full; }
+.badge { @apply px-2 py-1 rounded-lg text-xs; }
